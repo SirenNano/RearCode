@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 只有发通知需要权限；su 是 root 侧的，不需要系统权限 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <uses-sdk
+        android:minSdkVersion="30"
+        android:targetSdkVersion="36" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BackScreenPay">
+
+        <!-- 桌面图标 → 这个设置/测试页（永远不会拉起付款码） -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.BackScreenMain">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 只有小组件会走到这里：透明、无窗口、执行完自杀 -->
+        <activity
+            android:name=".LaunchActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:taskAffinity=""
+            android:theme="@style/Theme.BackScreenPay" />
+
+        <!-- 1x1 小组件 · 图标式 -->
+        <receiver
+            android:name=".QuickCodeWidget"
+            android:exported="true"
+            android:label="@string/widget_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info" />
+        </receiver>
+
+        <!-- 1x1 小组件 · 背屏（手机 + 背上那块屏） -->
+        <receiver
+            android:name=".QuickCodePhoneWidget"
+            android:exported="true"
+            android:label="@string/widget_label_phone">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_phone" />
+        </receiver>
+
+        <!-- 2x1 小组件 · 玻璃（左图右字） -->
+        <receiver
+            android:name=".QuickCodeGlassWidget"
+            android:exported="true"
+            android:label="@string/widget_label_glass">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_glass" />
+        </receiver>
+
+        <!-- 2x1 小组件 · 玻璃·右图 -->
+        <receiver
+            android:name=".QuickCodeGlassMirrorWidget"
+            android:exported="true"
+            android:label="@string/widget_label_glass_mirror">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_glass_mirror" />
+        </receiver>
+    </application>
+
+</manifest>

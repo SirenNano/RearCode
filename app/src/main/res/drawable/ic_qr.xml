@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    7x7 极简二维码（白色）—— 2x1 宽卡用，保持截图那一版的样子：
+    描边 0.6 模块（2.4 单位），中心块 1 模块（4 单位），中间留 1.6 单位空隙
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+
+    <!-- 左上角标 -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 h12 v2.4 h-12 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M0,9.6 h12 v2.4 h-12 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 h2.4 v12 h-2.4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M9.6,0 h2.4 v12 h-2.4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M4,4 h4 v4 h-4 z" />
+
+    <!-- 右上角标 -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M16,0 h12 v2.4 h-12 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M16,9.6 h12 v2.4 h-12 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M16,0 h2.4 v12 h-2.4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M25.6,0 h2.4 v12 h-2.4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M20,4 h4 v4 h-4 z" />
+
+    <!-- 左下角标 -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M0,16 h12 v2.4 h-12 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M0,25.6 h12 v2.4 h-12 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M0,16 h2.4 v12 h-2.4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M9.6,16 h2.4 v12 h-2.4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M4,20 h4 v4 h-4 z" />
+
+    <!-- 右下数据模块 -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M16,16 h4 v4 h-4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M24,16 h4 v4 h-4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M20,20 h4 v4 h-4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M16,24 h4 v4 h-4 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M24,24 h4 v4 h-4 z" />
+
+</vector>

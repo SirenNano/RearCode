@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 图标式小组件的底色：蓝方块 + 圆角（就是 App 图标那张脸） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/brand_blue" />
+    <corners android:radius="16dp" />
+</shape>

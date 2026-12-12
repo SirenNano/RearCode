@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    1x1「背屏」：手机背面（34x60 蓝机身）+ 顶部摄像头 + 底部一块小屏（26x34）
+    屏里是 7x7 的二维码（和 2x1 同一张），16dp 见方
+    —— 就是 v1.9 那版你说「做的不错」的比例，不动了
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="34dp"
+        android:layout_height="60dp"
+        android:layout_gravity="center"
+        android:background="@drawable/phone_body">
+
+        <!-- 摄像头 -->
+        <ImageView
+            android:id="@+id/phone_cam"
+            android:layout_width="5dp"
+            android:layout_height="5dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/phone_dot"
+            android:contentDescription="@string/app_name" />
+
+        <!-- 背上那块屏 -->
+        <FrameLayout
+            android:layout_width="26dp"
+            android:layout_height="34dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="5dp"
+            android:background="@drawable/phone_screen">
+
+            <ImageView
+                android:id="@+id/phone_qr"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/widget_card_title"
+                android:padding="5dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_qr"
+                android:tint="@color/brand_blue" />
+
+        </FrameLayout>
+
+    </FrameLayout>
+
+</FrameLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 品牌色 / 图标底（不随主题变） -->
+    <color name="brand_blue">#FF2C6CFF</color>
+    <color name="ic_launcher_background">#FF2C6CFF</color>
+
+    <!-- 界面配色：浅色主题（深色见 values-night/colors.xml） -->
+    <color name="ui_bg">#FFF5F6F8</color>
+    <color name="ui_card">#FFFFFFFF</color>
+    <color name="ui_text_primary">#FF16181D</color>
+    <color name="ui_text_secondary">#FF6B7280</color>
+    <color name="ui_divider">#12000000</color>
+    <color name="ui_ok">#FF1F9D55</color>
+    <color name="ui_warn">#FFE5484D</color>
+    <color name="ui_btn_secondary">#0F000000</color>
+    <color name="ui_on_ok">#FFFFFFFF</color>
+</resources>

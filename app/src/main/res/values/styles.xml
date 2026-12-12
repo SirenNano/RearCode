@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        点桌面图标打开的那一页：跟随系统深浅色。
+        windowActionBar / windowNoTitle 必须显式关掉——DeviceDefault 默认会画一条黑底 ActionBar，
+        就是他说的「上面那个大黑边」。
+    -->
+    <style name="Theme.BackScreenMain" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/ui_bg</item>
+        <item name="android:colorBackground">@color/ui_bg</item>
+        <item name="android:statusBarColor">@color/ui_bg</item>
+        <item name="android:navigationBarColor">@color/ui_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+</resources>

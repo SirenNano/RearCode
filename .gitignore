@@ -1,0 +1,27 @@
+# ---------- 构建产物 ----------
+build/
+.gradle/
+.kotlin/
+out/
+*.apk
+*.aab
+*.aar
+
+# ---------- 本机工具链 / 中间产物（几十 MB，绝不入库） ----------
+work/
+
+# ---------- 签名与本地配置（绝对不要上传） ----------
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# ---------- IDE ----------
+.idea/
+*.iml
+.vscode/
+
+# ---------- 系统垃圾 ----------
+.DS_Store
+Thumbs.db
+*.log

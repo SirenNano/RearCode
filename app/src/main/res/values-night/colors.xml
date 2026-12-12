@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 界面配色：深色主题 -->
+    <color name="ui_bg">#FF0C0E12</color>
+    <color name="ui_card">#FF191B20</color>
+    <color name="ui_text_primary">#FFF2F5FF</color>
+    <color name="ui_text_secondary">#FF8D97A8</color>
+    <color name="ui_divider">#1AFFFFFF</color>
+    <color name="ui_ok">#FF5FD07F</color>
+    <color name="ui_warn">#FFFF7A7A</color>
+    <color name="ui_btn_secondary">#14FFFFFF</color>
+    <color name="ui_on_ok">#FF0C0E12</color>
+</resources>

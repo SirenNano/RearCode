@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Theme.NoDisplay = 这个 Activity 根本不会创建窗口。
+        「无界面」就应该是这样：不是打开一个透明窗口再关掉，而是从来没有窗口。
+        Activity 自己也必须在 onCreate 里立刻 finish（否则系统会抛
+        "did not call finish() prior to onResume() completing"）。
+    -->
+    <style name="Theme.BackScreenPay" parent="@android:style/Theme.NoDisplay">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@style/Animation.BackScreenPay.None</item>
+    </style>
+
+    <!-- 万一系统还是给了一帧，进入 / 退出 / 任务切换全部无动画 -->
+    <style name="Animation.BackScreenPay.None" parent="@android:style/Animation">
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+        <item name="android:taskOpenEnterAnimation">@null</item>
+        <item name="android:taskOpenExitAnimation">@null</item>
+        <item name="android:taskCloseEnterAnimation">@null</item>
+        <item name="android:taskCloseExitAnimation">@null</item>
+        <item name="android:taskToFrontEnterAnimation">@null</item>
+        <item name="android:taskToFrontExitAnimation">@null</item>
+        <item name="android:taskToBackEnterAnimation">@null</item>
+        <item name="android:taskToBackExitAnimation">@null</item>
+    </style>
+
+</resources>

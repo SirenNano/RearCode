@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">背屏付款码</string>
+
+    <!-- 图标式 1x1：蓝底那几条线（无字模式用） -->
+    <string name="widget_label">背屏付款码 · 图标</string>
+    <string name="widget_description">图标式：点一下，把支付宝付款码投到底部背屏</string>
+
+    <!-- 背屏 1x1：手机 + 背上那块屏 -->
+    <string name="widget_label_phone">背屏付款码 · 背屏</string>
+    <string name="widget_desc_phone">手机背面那块屏：点一下，把付款码投上去</string>
+
+    <!-- 宽卡 2x1 · 玻璃版：半透明深色、贴边全宽 -->
+    <string name="widget_label_glass">背屏付款码 · 玻璃</string>
+    <string name="widget_desc_glass">玻璃版：点一下，把支付宝付款码投到底部背屏</string>
+
+    <!-- 宽卡 2x1 · 玻璃镜像：文字在左、二维码在右 -->
+    <string name="widget_label_glass_mirror">背屏付款码 · 玻璃·右图</string>
+    <string name="widget_desc_glass_mirror">玻璃（右图版）：点一下，把支付宝付款码投到底部背屏</string>
+
+    <!-- 共用文案 -->
+    <string name="widget_card_title">付款码</string>
+    <string name="widget_card_sub">投放到背屏</string>
+</resources>
